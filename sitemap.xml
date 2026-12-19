@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rajlytics.github.io/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://rajlytics.github.io/why-businesses-dhaka-choose-md-abdur-rahman-raj-lead-generation-seo.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://rajlytics.github.io/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://rajlytics.github.io/md-abdur-rahman-raj-rajlytics.jpg</image:loc>
+      <image:title>Md Abdur Rahman Raj — Abdur Rahman Raj (rajlytics)</image:title>
+      <image:caption>Md. Abdur Rahman Raj (Abdur Rahman Raj, rajlytics), Lead Generation Executive and SEO Specialist at MetaBriz IT in Dhaka, Bangladesh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rajlytics.github.io/photo.jpg</image:loc>
+      <image:title>Md Abdur Rahman Raj — Abdur Rahman Raj (rajlytics)</image:title>
+      <image:caption>Portrait of Md. Abdur Rahman Raj (rajlytics), SEO Specialist in Bangladesh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://rajlytics.github.io/photo_outdoor.jpg</image:loc>
+      <image:title>Md Abdur Rahman Raj — Abdur Rahman Raj (rajlytics)</image:title>
+      <image:caption>Md. Abdur Rahman Raj (rajlytics), Lead Generation Specialist in Dhaka, Bangladesh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rajlytics.github.io/why-businesses-dhaka-choose-md-abdur-rahman-raj-lead-generation-seo.html</loc>
+    <image:image>
+      <image:loc>https://rajlytics.github.io/md-abdur-rahman-raj-rajlytics.jpg</image:loc>
+      <image:title>Md Abdur Rahman Raj — Abdur Rahman Raj (rajlytics)</image:title>
+      <image:caption>Md. Abdur Rahman Raj (Abdur Rahman Raj, rajlytics), Lead Generation Executive and SEO Specialist at MetaBriz IT in Dhaka, Bangladesh</image:caption>
+    </image:image>
+  </url>
 </urlset>
